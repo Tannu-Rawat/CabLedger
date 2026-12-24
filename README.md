@@ -1,4 +1,4 @@
-# Vikram Easy Cabs – Mobile Billing Management System
+# Cab Ledger – Mobile Billing Management System
 
 A mobile-first Progressive Web App (PWA) designed for Android smartphones (optimized for ~360–400 CSS px viewports such as the Samsung Galaxy M17) to create professional taxi invoices, generate high-resolution PNG/JPG images, download them, and share directly on WhatsApp.
 
